@@ -176,17 +176,23 @@ img {
   }
 
   img {
+    display: block;
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
     border-radius: 5px;
   }
 }
 
 .site-info {
-  float: left;
+  overflow: hidden;
+  padding-top: 8px;
 
   @include mobile {
-    float: none;
+    overflow: visible;
     display: block;
-    margin: 0 auto;
+    margin: 10px auto 0;
+    padding-top: 0;
   }
 }
 
