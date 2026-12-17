@@ -7,7 +7,27 @@
   -webkit-box-shadow: 3px 3px rgba(0,0,0,0.1);
   box-shadow: 3px 3px rgba(0,0,0,0.1);
   margin: 20px 0 20px 0;
-  overflow: scroll;
+  overflow-x: auto;
+}
+
+// kramdown wraps code as div.highlight > pre.highlight; style only the outer box
+pre.highlight {
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  margin: 0;
+  overflow: visible;
+}
+
+pre code {
+  font-size: 14px;
+}
+
+// long display equations scroll inside their own box
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
 }
 
 code {
