@@ -13,7 +13,7 @@ Place the drunkard on a straight street with the bar at position $$0$$. At every
 
 $$X_n = \xi_1 + \xi_2 + \cdots + \xi_n, \qquad X_0 = 0.$$
 
-The sequence $$X_0, X_1, X_2, \ldots$$ is a Markov chain, since his next position depends only on his current position and not on how he got there:
+The sequence $$X_0, X_1, X_2, \ldots$$ is a Markov chain, which means that his next position depends only on his current position and not on how he got there, so that
 
 $$P(X_{n+1} = j \mid X_n = i, X_{n-1}, \ldots, X_0) = P(X_{n+1} = j \mid X_n = i) = p(i, j),$$
 
@@ -53,7 +53,7 @@ $$\text{he returns with probability } 1 \iff \sum_{n \geq 1} u_{2n} = \infty.$$
 
 In one dimension the series $$\sum_n \frac{1}{\sqrt{\pi n}}$$ diverges, so the drunkard always gets back to the bar.
 
-In two dimensions, rotate the grid by $$45°$$ and consider $$U_n = x_n + y_n$$ and $$V_n = x_n - y_n$$. A step $$(\pm 1, 0)$$ or $$(0, \pm 1)$$ changes $$(U, V)$$ by $$(\pm 1, \pm 1)$$, with all four sign combinations equally likely. Hence $$U$$ and $$V$$ are two independent one-dimensional walks, and he is at the origin exactly when both of them are at $$0$$:
+In two dimensions, rotate the grid by $$45°$$ and consider $$U_n = x_n + y_n$$ and $$V_n = x_n - y_n$$. A step $$(\pm 1, 0)$$ or $$(0, \pm 1)$$ changes $$(U, V)$$ by $$(\pm 1, \pm 1)$$, with all four sign combinations equally likely. Hence $$U$$ and $$V$$ are two independent one-dimensional walks, and he is at the origin exactly when both of them are at $$0$$, which gives
 
 $$u_{2n} = \left( \binom{2n}{n} 2^{-2n} \right)^2 \approx \frac{1}{\pi n}.$$
 
@@ -90,7 +90,7 @@ A stronger statement holds. A finite Markov chain in which every state can reach
 
 $$\pi(y) = \sum_{x \in S} \pi(x) \, p(x, y) \quad \text{for every } y, \qquad \sum_{y} \pi(y) = 1,$$
 
-and $$\pi(y)$$ equals the long-run fraction of time the walker spends at $$y$$. Kac's formula relates it to returning to the bar: the mean number of steps needed to come back to a state $$x$$ is $$1 / \pi(x)$$.
+and $$\pi(y)$$ equals the long-run fraction of time the walker spends at $$y$$. Kac's formula relates it to returning to the bar, since it states that the mean number of steps needed to come back to a state $$x$$ is $$1 / \pi(x)$$.
 
 ### Exact solution in the corridor
 
@@ -106,7 +106,7 @@ With the bounce-back rule the walker therefore spends half as much time at each 
 
 All the code uses `numpy` and `matplotlib`. The blocks below should be run in order, since later blocks use functions defined in earlier ones.
 
-### 3.1 One dimension: the corridor
+### 3.1 The corridor in one dimension
 
 ```python
 import numpy as np
@@ -148,7 +148,7 @@ plt.show()
 
 ![1D walk](/images/random_walk/walk_1d.png)
 
-### 3.2 Two dimensions: the room
+### 3.2 The room in two dimensions
 
 The function `make_room` builds the room in any dimension. The outer layer of cells is the wall, and `number_of_obstacles` randomly chosen inner cells are blocked. The function `walk_with_walls` applies the four-step rule above.
 
@@ -224,7 +224,7 @@ plt.show()
 
 ![2D walk](/images/random_walk/walk_2d.png)
 
-### 3.3 Three dimensions: the box
+### 3.3 The box in three dimensions
 
 The same two functions work in three dimensions.
 
@@ -342,7 +342,7 @@ figure.tight_layout()
 plt.show()
 ```
 
-Output:
+The code prints the following output.
 
 ```
 1D  no walls: returned by step 20000: 0.995   with walls: 1.000, mean return time 19.0 +/- 0.7
@@ -417,4 +417,4 @@ In the corridor, the simulated fractions agree with the exact stationary distrib
 
 ![3D visits](/images/random_walk/visits_3d.png)
 
-In the room and the box there is no simple formula, but the pictures show the same pattern as the corridor: cells next to the outer wall are visited less often than cells in the middle.
+In the room and the box there is no simple formula, but the pictures show that, as in the corridor, cells next to the outer wall are visited less often than cells in the middle.
