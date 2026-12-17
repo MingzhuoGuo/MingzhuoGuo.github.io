@@ -9,4 +9,4 @@ From today on, I will cherish them.
 
 I am so happy that today, through an incredibly strong twist of fate, I found my way back to two friends who are truly worth it.
 
-I like you, Li Muchen.
+I love you so much, Li Muchen.
