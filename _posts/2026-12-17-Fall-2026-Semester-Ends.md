@@ -1,0 +1,11 @@
+---
+layout: post
+title: "The Fall 2026 Semester Has Ended"
+---
+
+The Fall 2026 semester is over. I have added my course notes for two classes to the [Writing](/writing/) section:
+
+- [Math 235 Note Abstract Algebra Fall2026](/writing/MATH235_note2026Fall.pdf) — my notes for MATH 235 (Algebra 1), a math course covering the arithmetic of the integers, rings, ideals and quotient rings, and groups.
+- [PHYS 257: Experimental Method I Notes](/writing/phys257_note2026Fall.pdf) — my notes for PHYS 257 (Experimental Methods I), a physics course.
+
+A note on these notes: I wrote them by hand myself, in my own words. I then took photos of them and had them converted into LaTeX with the help of Claude, an AI assistant, so there may be transcription errors. All course content belongs to the instructors, and the instructors have the final say on its interpretation. If anything here differs from what was taught in class, the instructors' lectures and materials take precedence.
