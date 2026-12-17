@@ -84,7 +84,7 @@ $$p(0, 1) = 1, \qquad p(L, L-1) = 1, \qquad p(k, k \pm 1) = \tfrac{1}{2} \quad (
 
 ### Returning to the bar with walls
 
-Because $$S$$ is finite, the drunkard gets back to the bar with probability $$1$$ in every dimension. From any cell there is a path back to the bar of at most $$|S|$$ steps, and the walker follows it with probability at least $$\delta = (2d)^{-|S|} > 0$$. In every block of $$|S|$$ steps he therefore gets back to the bar with probability at least $$\delta$$, and the probability of not having returned after $$k$$ such blocks is at most $$(1 - \delta)^k \to 0$$.
+Because $$S$$ is finite, the drunkard gets back to the bar with probability $$1$$ in every dimension. From any cell there is a path back to the bar of at most $$\lvert S \rvert$$ steps, and the walker follows it with probability at least $$\delta = (2d)^{-\lvert S \rvert} > 0$$. In every block of $$\lvert S \rvert$$ steps he therefore gets back to the bar with probability at least $$\delta$$, and the probability of not having returned after $$k$$ such blocks is at most $$(1 - \delta)^k \to 0$$.
 
 A stronger statement holds. A finite Markov chain in which every state can reach every other state has a unique stationary distribution $$\pi$$, defined by
 
