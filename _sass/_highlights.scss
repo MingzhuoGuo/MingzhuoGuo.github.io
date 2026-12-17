@@ -28,6 +28,12 @@ mjx-container[display="true"] {
   overflow-x: auto;
   overflow-y: hidden;
   max-width: 100%;
+  padding: 2px 0;
+}
+
+// keep anything inside a post from widening the whole page
+.entry {
+  overflow-x: hidden;
 }
 
 code {
