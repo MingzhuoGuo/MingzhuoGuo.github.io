@@ -3,7 +3,7 @@ layout: post
 title: "The Drunkard's Walk, With Walls"
 ---
 
-A drunk man leaves a bar and tries to walk home. Every step he takes is random, which means he has no memory of where he came from and no idea where he is going. The question here is whether he will ever get back to the bar, and the answer turns out to depend on the number of dimensions he walks in. In this post I work out some of the mathematics of this drunkard's walk, then put the drunkard into a corridor, a room and a box with walls and obstacles, and simulate what happens with Python.
+A drunk man leaves a bar and starts walking. Every step he takes is random, which means he has no memory of where he came from and no idea where he is going. The question here is whether he will ever get back to the bar, and the answer turns out to depend on the number of dimensions he walks in. In this post I work out some of the mathematics of this drunkard's walk, then put the drunkard into a corridor, a room and a box with walls and obstacles, and simulate what happens with Python.
 
 ## 1. The drunkard's walk as a Markov chain
 
@@ -37,7 +37,7 @@ so after $$n$$ steps his typical distance from the bar is of order $$\sqrt{n}$$.
 
 ### Pólya's theorem
 
-Pólya's theorem determines whether the drunkard gets home. Let $$u_{2n} = P(X_{2n} = 0)$$ be the probability that he is at the bar after $$2n$$ steps (he can only be there after an even number of steps). In one dimension the formula above gives
+Pólya's theorem determines whether the drunkard gets back to the bar. Let $$u_{2n} = P(X_{2n} = 0)$$ be the probability that he is at the bar after $$2n$$ steps (he can only be there after an even number of steps). In one dimension the formula above gives
 
 $$u_{2n} = \binom{2n}{n} 2^{-2n} \approx \frac{1}{\sqrt{\pi n}},$$
 
@@ -51,13 +51,13 @@ On the other hand, $$R$$ counts the times $$2n$$ at which he is at $$0$$, so $$E
 
 $$\text{he returns with probability } 1 \iff \sum_{n \geq 1} u_{2n} = \infty.$$
 
-In one dimension the series $$\sum_n \frac{1}{\sqrt{\pi n}}$$ diverges, so the drunkard always comes home.
+In one dimension the series $$\sum_n \frac{1}{\sqrt{\pi n}}$$ diverges, so the drunkard always gets back to the bar.
 
 In two dimensions, rotate the grid by $$45°$$ and consider $$U_n = x_n + y_n$$ and $$V_n = x_n - y_n$$. A step $$(\pm 1, 0)$$ or $$(0, \pm 1)$$ changes $$(U, V)$$ by $$(\pm 1, \pm 1)$$, with all four sign combinations equally likely. Hence $$U$$ and $$V$$ are two independent one-dimensional walks, and he is at the origin exactly when both of them are at $$0$$:
 
 $$u_{2n} = \left( \binom{2n}{n} 2^{-2n} \right)^2 \approx \frac{1}{\pi n}.$$
 
-The harmonic series $$\sum \frac{1}{n}$$ diverges, so in two dimensions he also comes home with probability $$1$$.
+The harmonic series $$\sum \frac{1}{n}$$ diverges, so in two dimensions he also gets back to the bar with probability $$1$$.
 
 In three dimensions no such trick is available, but the same type of estimate (the local central limit theorem) gives
 
@@ -65,11 +65,11 @@ $$u_{2n} \approx 2 \left( \frac{3}{4 \pi n} \right)^{3/2}.$$
 
 The series $$\sum n^{-3/2}$$ converges, so $$f < 1$$ and there is a positive probability that the drunk bird never returns. The exact value is $$f \approx 0.3405$$.
 
-This is Pólya's theorem (1921). The simple random walk returns to its starting point with probability $$1$$ in one and two dimensions, and with probability less than $$1$$ in three or more dimensions. Shizuo Kakutani summarised it by saying that a drunk man will find his way home, but a drunk bird may get lost forever.
+This is Pólya's theorem (1921). The simple random walk returns to its starting point with probability $$1$$ in one and two dimensions, and with probability less than $$1$$ in three or more dimensions. Shizuo Kakutani summarised it by saying that a drunk man will always find his way back, but a drunk bird may get lost forever.
 
 ## 2. Adding walls
 
-In the rest of this post the drunkard walks in a corridor (1D), a room (2D) or a box (3D). The room and the box are enclosed by walls and contain obstacles at randomly chosen inner cells. Each step follows the rule below.
+In the rest of this post the drunkard walks in a corridor (1D), a room (2D) or a box (3D). The room and the box are enclosed by walls and contain obstacles at randomly chosen inner cells. As before, the bar is the cell where he starts. Each step follows the rule below.
 
 1. Pick one of the $$2d$$ directions with equal probability.
 2. If the cell in that direction is open, step there.
@@ -82,15 +82,15 @@ The next position still depends only on the current one, so the walk is again a 
 
 $$p(0, 1) = 1, \qquad p(L, L-1) = 1, \qquad p(k, k \pm 1) = \tfrac{1}{2} \quad (0 < k < L).$$
 
-### Returning home with walls
+### Returning to the bar with walls
 
-Because $$S$$ is finite, the drunkard returns home with probability $$1$$ in every dimension. From any cell there is a path back to the start of at most $$|S|$$ steps, and the walker follows it with probability at least $$\delta = (2d)^{-|S|} > 0$$. In every block of $$|S|$$ steps he therefore gets home with probability at least $$\delta$$, and the probability of not having returned after $$k$$ such blocks is at most $$(1 - \delta)^k \to 0$$.
+Because $$S$$ is finite, the drunkard gets back to the bar with probability $$1$$ in every dimension. From any cell there is a path back to the bar of at most $$|S|$$ steps, and the walker follows it with probability at least $$\delta = (2d)^{-|S|} > 0$$. In every block of $$|S|$$ steps he therefore gets back to the bar with probability at least $$\delta$$, and the probability of not having returned after $$k$$ such blocks is at most $$(1 - \delta)^k \to 0$$.
 
 A stronger statement holds. A finite Markov chain in which every state can reach every other state has a unique stationary distribution $$\pi$$, defined by
 
 $$\pi(y) = \sum_{x \in S} \pi(x) \, p(x, y) \quad \text{for every } y, \qquad \sum_{y} \pi(y) = 1,$$
 
-and $$\pi(y)$$ equals the long-run fraction of time the walker spends at $$y$$. Kac's formula relates it to returning home: the mean number of steps needed to come back to a state $$x$$ is $$1 / \pi(x)$$.
+and $$\pi(y)$$ equals the long-run fraction of time the walker spends at $$y$$. Kac's formula relates it to returning to the bar: the mean number of steps needed to come back to a state $$x$$ is $$1 / \pi(x)$$.
 
 ### Exact solution in the corridor
 
@@ -257,7 +257,7 @@ plt.show()
 
 ## 4. Pólya's theorem in simulation
 
-To test Pólya's theorem, 4000 drunkards each walk 20000 steps, and for every $$n$$ the code records the fraction of them that have returned home at least once within the first $$n$$ steps. This is done once with no walls and once in the corridor, room and box from section 3, starting from their middle cells.
+To test Pólya's theorem, 4000 drunkards each walk 20000 steps, and for every $$n$$ the code records the fraction of them that have been back to the bar at least once within the first $$n$$ steps. This is done once with no walls and once in the corridor, room and box from section 3, starting from their middle cells.
 
 ```python
 def fraction_returned_free(dimension, number_of_walkers, number_of_steps, random_generator):
@@ -296,10 +296,10 @@ def fraction_returned_with_walls(blocked, start_cell, number_of_walkers, number_
         still_blocked = blocked[tuple(proposed.T)]
         proposed[still_blocked] = positions[still_blocked]             # stay
         positions = proposed
-        back_home = np.all(positions == start, axis=1)
-        newly_returned = back_home & ~has_returned
+        back_at_bar = np.all(positions == start, axis=1)
+        newly_returned = back_at_bar & ~has_returned
         first_return_step[newly_returned] = step_index + 1
-        has_returned |= back_home
+        has_returned |= back_at_bar
         fraction_returned[step_index] = has_returned.mean()
     return fraction_returned, first_return_step
 
@@ -337,7 +337,7 @@ for axes, title in ((axes_free, "no walls"), (axes_walls, "with walls and obstac
     axes.set_xlabel("number of steps n")
     axes.set_title(title)
     axes.legend()
-axes_free.set_ylabel("fraction of walkers back home by step n")
+axes_free.set_ylabel("fraction of walkers back at the bar by step n")
 figure.tight_layout()
 plt.show()
 ```
@@ -352,7 +352,7 @@ Output:
 
 ![Pólya comparison](/images/random_walk/polya_return.png)
 
-Without walls (left), the 1D curve is close to $$1$$ after 20000 steps (0.995), and the 3D curve levels off at 0.348, close to Pólya's value $$0.3405$$. The 2D curve is only at 0.753 and still rising slowly. In two dimensions the drunkard does come home with probability $$1$$, but it can take a very long time.
+Without walls (left), the 1D curve is close to $$1$$ after 20000 steps (0.995), and the 3D curve levels off at 0.348, close to Pólya's value $$0.3405$$. The 2D curve is only at 0.753 and still rising slowly. In two dimensions the drunkard does get back to the bar with probability $$1$$, but it can take a very long time.
 
 With walls and obstacles (right), the fraction reaches 1.000 in every dimension well before step 20000. The 1D mean return time is $$19.0 \pm 0.7$$ steps, consistent with the value $$L = 20$$ from Kac's formula. In the room and the box the mean return times are longer (301 and 1058 steps), since there are more cells to wander through before coming back.
 
