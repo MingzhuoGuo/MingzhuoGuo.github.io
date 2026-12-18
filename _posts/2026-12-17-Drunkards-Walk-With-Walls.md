@@ -90,7 +90,19 @@ A stronger statement holds. A finite Markov chain in which every state can reach
 
 $$\pi(y) = \sum_{x \in S} \pi(x) \, p(x, y) \quad \text{for every } y, \qquad \sum_{y} \pi(y) = 1,$$
 
-and $$\pi(y)$$ equals the long-run fraction of time the walker spends at $$y$$. Kac's formula relates it to returning to the bar, since it states that the mean number of steps needed to come back to a state $$x$$ is $$1 / \pi(x)$$.
+and $$\pi(y)$$ equals the long-run fraction of time the walker spends at $$y$$.
+
+### Kac's formula
+
+For a state $$x$$, define the return time
+
+$$T_x = \min\{\, n \geq 1 \mid X_n = x \,\},$$
+
+the first step $$n \geq 1$$ at which the walker is at $$x$$, given that he starts at $$X_0 = x$$. Kac's formula states that, for a finite Markov chain in which every state can reach every other state,
+
+$$E[T_x \mid X_0 = x] = \frac{1}{\pi(x)}.$$
+
+The reason is that the walker spends a fraction $$\pi(x)$$ of his time at $$x$$. Over a long walk of $$N$$ steps he therefore visits $$x$$ about $$N \pi(x)$$ times, and the average gap between two consecutive visits is about $$\frac{N}{N \pi(x)} = \frac{1}{\pi(x)}$$ steps. Taking $$x$$ to be the bar, the formula gives the mean number of steps the drunkard needs to get back to the bar.
 
 ### Exact solution in the corridor
 
