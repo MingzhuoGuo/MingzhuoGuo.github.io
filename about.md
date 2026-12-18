@@ -8,7 +8,7 @@ Some information about me!
 
 ### More Information
 
-I'm a U1 undergraduate student at McGill University, majoring in Honours Physics. I am interested in high-energy physics (hep-th and hep-ex), neutron stars and nuclear astrophysics, and also a little in low-dimensional systems. My focus largely depends on which group I am currently working with.
+I'm a U1 undergraduate student at McGill University, majoring in Honours Physics. I am interested in astrophysics, especially neutron stars and nuclear astrophysics. My focus largely depends on which group I am currently working with.
 
 I have a wide range of interests, and I am willing to try new things. I like hiking, mountain climbing, biking, and writing poems.
 
