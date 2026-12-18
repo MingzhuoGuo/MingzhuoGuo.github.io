@@ -18,7 +18,7 @@ My grandma raised me. She used to be a chef at the middle school affiliated with
 
 I became interested in physics because of a film I watched in middle school called *横空出世*, meaning "*roaring across the horizon*". After that I read some books, including *QED: The Strange Theory of Light and Matter* by R. Feynman. They sparked my interest and led me to decide to study natural science. I am still a beginner!
 
-My interest in particle physics was mostly inspired by Oppenheimer.
+My interest in nuclear astrophysics and particle physics is influenced by Oppenheimer.
 
 
 
