@@ -8,8 +8,16 @@ layout: default
 
       <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
 
+      <div class="date">
+        {{ post.date | date: "%B %-d, %Y" }}
+      </div>
+
+      {% assign excerpt_text = post.excerpt | strip_html | strip %}
+      {% if excerpt_text == "" %}
+        {% assign excerpt_text = post.content | strip_html | strip | truncate: 300 %}
+      {% endif %}
       <div class="entry">
-        {{ post.excerpt }}
+        <p>{{ excerpt_text }}</p>
       </div>
 
       <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>

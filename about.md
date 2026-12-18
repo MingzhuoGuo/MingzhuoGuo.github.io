@@ -8,17 +8,17 @@ Some information about me!
 
 ### More Information
 
-I'm a u1 undergraduate student at McGill University. I major in honours physics. I am interested in hepth-ex and neutron star and nuclear astrophysics, and actually a bit low-dimensional systems. Great ly depends on which group I'm currently joining. 
+I'm a U1 undergraduate student at McGill University, majoring in Honours Physics. I am interested in high-energy physics (hep-th and hep-ex), neutron stars and nuclear astrophysics, and also a little in low-dimensional systems. My focus largely depends on which group I am currently working with.
 
 I have a wide range of interests, and I am willing to try new things. I like hiking, mountain climbing, biking, and writing poems.
 
-I like reading books, especially historical biography and prose. My favourite two biography is *American Prometheus: The Triumph and tragedy of J.Robert Oppenheimer*, and he is my most admired scientists. 
+I like reading books, especially historical biographies and prose. My favourite biography is *American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer*, and Oppenheimer is the scientist I admire most.
 
-I like playing tower defense game and point-and-click escape puzzeling game. Like Arknights, Rusty Lake series and Forgotten Hill series. 
+I like playing tower defense games and point-and-click escape puzzle games, such as Arknights, the Rusty Lake series and the Forgotten Hill series.
 
-I grew up in Handan, Hebei. I speak Jin Chinese. 
+I grew up in Handan, Hebei, and I speak Jin Chinese.
 
-If you are interested, here is some more background story of me: [click](/about/story/)
+If you are interested, here is a bit more of my background: [click here](/about/story/)
 
 ### Contact me
 

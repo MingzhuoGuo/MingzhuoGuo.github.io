@@ -8,17 +8,17 @@ exclude: true
 
 ### Hello World
 
-I grew up in a place called Handan Iron&Steel Fertilizer Plant. I have over 8 years of hands-on farming and crop&herd management experience. I am confident to say that I know how to grow any kinds of chinese northern crops. If someone from agricultural major wants to talk to me, I'm willing to share lots of practical experience! Even though I have no theoritical knowledge about it. 
+I grew up in a place called the Handan Iron & Steel Fertilizer Plant. I have over 8 years of hands-on experience in farming and in crop and herd management, and I am confident that I know how to grow almost any kind of crop from northern China. If anyone majoring in agriculture wants to talk to me, I am happy to share lots of practical experience, even though I have no theoretical knowledge of it.
 
-Until summer 2026, I have 5 goats, 24 hens&roosters and 12 geese, together with 2 herding dogs.
+As of summer 2026, I have 5 goats, 24 hens and roosters, and 12 geese, together with 2 herding dogs.
 
-My grandma raised me and she was a former chef in the factory's affiliated middle school. She taught me cooking techniques when I was at a very young age since she always had to work in the fields for entire day and my grandpa was disabled. Me and my cousin took the job to cook. This experience helped me to get a job later, I worked at a restaurant during 3.2024 to 7.2024, starting from a waiter to an assistant chef. I may occasionallt post some of my specialities dishes in the blog. I promise I can do all of them. 
+My grandma raised me. She used to be a chef at the middle school affiliated with the factory. She taught me how to cook when I was very young, because she had to work in the fields all day and my grandpa was disabled, so my cousin and I took over the cooking. This experience later helped me get a job. From March to July 2024 I worked at a restaurant, starting as a waiter and later becoming an assistant chef. I may occasionally post some of my specialty dishes on the blog, and I promise I can cook all of them.
 
 ### About my study
 
-I am interested in Physics simply due to a file I watched when I was in middle school, it is called *横空出世*, meaning "*roaring across the horizon*". After that I read some books including *QED: The Strange Theory of Light and Matter* by R. Feynman. These things lightened up my interest and made me make the decision to get into natural science. I am still a beginner! 
+I became interested in physics because of a film I watched in middle school called *横空出世*, meaning "*roaring across the horizon*". After that I read some books, including *QED: The Strange Theory of Light and Matter* by R. Feynman. They sparked my interest and led me to decide to study natural science. I am still a beginner!
 
-My interest in the particle physics was mostly influenced by Oppenheimer. 
+My interest in particle physics was mostly inspired by Oppenheimer.
 
 
 

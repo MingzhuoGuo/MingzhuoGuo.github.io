@@ -2,9 +2,6 @@
 layout: post
 title: "TSI Seminar 1"
 ---
-I start to go to TSI weekly seminars and department's colloquium if there is no time/schedule conflict and if I indeed interested in the topic.
+I have started going to the TSI weekly seminars and the department's colloquia when there is no schedule conflict and the topic interests me.
 
-This Tuesday I went to the seminar presented by Dr. Chris Carr from Princeton University. He talked about regulating the growth of galaxies through their circumgalactic medium (CGM). He introduced a simplified 
-one dimensional analytic model of the CGM-galaxy connection which highlights the topic of Baryon Cycle. The he introduced the mass loading, energy loading and metal loading factors to point out that galactic winds with higher
-energy and low mass loading heat and expand the CGM, minimizing cooling and regulating the gas supply of galaxies and their star formation. And he suggest the observating method by detecting the abundance ratio of N and O
-in CGM. Then he remained some future topics to be explored. I am very interested in this topic. Visitor can contact me to get more detailed information that I took from this presentation. Or directly him.
+This Tuesday I went to a seminar given by Dr. Chris Carr from Princeton University. He talked about regulating the growth of galaxies through their circumgalactic medium (CGM). He introduced a simplified one-dimensional analytic model of the CGM–galaxy connection, which highlights the baryon cycle. He then introduced the mass loading, energy loading and metal loading factors to show that galactic winds with higher energy loading and lower mass loading heat and expand the CGM, which minimizes cooling and regulates the gas supply of galaxies and their star formation. He also suggested an observational method based on measuring the N/O abundance ratio in the CGM. Finally, he outlined some topics still to be explored. I am very interested in this topic. Visitors can contact me for the more detailed notes I took during the presentation, or contact him directly.
